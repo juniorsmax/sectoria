@@ -1,0 +1,14 @@
+{
+  "name": "sectoria",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SectorIA — Diagnóstico de madurez digital y generación de propuestas comerciales",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/web",
+    "build": "npm run build --workspace=packages/web",
+    "preview": "npm run preview --workspace=packages/web"
+  }
+}

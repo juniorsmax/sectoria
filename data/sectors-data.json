@@ -1,0 +1,974 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-04-13",
+  "totalSectors": 17,
+  "totalSubsectors": 182,
+  "totalProcesses": 127,
+  "totalNeeds": 142,
+  "totalSolutions": 154,
+  "sectors": [
+    {
+      "id": 1,
+      "name": "HOSTELERÍA Y RESTAURACIÓN",
+      "color": "#E74C3C",
+      "icon": "🍽️",
+      "subsectors": [
+        "Restaurantes y bares",
+        "Cafeterías y panaderías",
+        "Hoteles y alojamientos turísticos",
+        "Catering y eventos",
+        "Food trucks y dark kitchens",
+        "Discotecas y locales de ocio nocturno"
+      ],
+      "currentProcesses": [
+        "Gestión de reservas (manual, teléfono, libreta)",
+        "Toma de comandas en papel o PDA básica",
+        "Control de stock e inventario manual",
+        "Gestión de proveedores por WhatsApp/llamadas",
+        "Contabilidad con Excel o gestoría externa",
+        "Marketing boca a boca o redes sin estrategia",
+        "Gestión de personal con cuadrantes manuales",
+        "Control de costes por intuición/experiencia"
+      ],
+      "needs": [
+        "Sistema unificado de reservas con confirmación automática",
+        "TPV inteligente con analítica de ventas en tiempo real",
+        "Control de stock con alertas de mínimos y caducidades",
+        "Gestión automatizada de pedidos a proveedores",
+        "Carta digital con actualización dinámica de precios",
+        "Sistema de fidelización de clientes con CRM",
+        "Gestión de reseñas online (Google, TripAdvisor, Yelp)",
+        "Cuadrantes de personal con gestión de turnos automática",
+        "Control de costes de receta y food cost en tiempo real"
+      ],
+      "aiSolutions": [
+        "Predicción de demanda por día/hora para ajustar compras y personal",
+        "Chatbot de reservas y atención 24/7 (WhatsApp, web, Instagram)",
+        "Análisis de sentimiento de reseñas online con respuesta automatizada",
+        "Optimización de carta basada en rentabilidad y popularidad de platos",
+        "Reconocimiento de patrones de consumo para personalización de ofertas",
+        "Visión artificial para control de calidad de platos antes de servir",
+        "Previsión de caducidades y merma para reducir desperdicio alimentario",
+        "Generación automática de contenido para redes sociales y marketing",
+        "Asistente IA para formación de personal nuevo"
+      ],
+      "kpis": [
+        "Ticket medio",
+        "Rotación de mesas",
+        "Food cost %",
+        "Satisfacción cliente",
+        "Tasa de repetición"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "COMERCIO MINORISTA (RETAIL)",
+      "color": "#3498DB",
+      "icon": "🛍️",
+      "subsectors": [
+        "Tiendas de ropa y moda",
+        "Supermercados y alimentación",
+        "Ferreterías y bricolaje",
+        "Farmacias y parafarmacia",
+        "Ópticas",
+        "Joyerías y relojería",
+        "Librerías y papelerías",
+        "Floristerías",
+        "Tiendas de electrónica",
+        "Tiendas de deportes",
+        "Tiendas de mascotas",
+        "Bazares y todo a cien",
+        "Tiendas de segunda mano",
+        "Estancos"
+      ],
+      "currentProcesses": [
+        "Control de inventario manual o con TPV básico",
+        "Escaparatismo y visual merchandising por intuición",
+        "Compras a proveedores según experiencia",
+        "Fijación de precios sin análisis de mercado",
+        "Gestión de empleados con Excel",
+        "Contabilidad delegada en gestoría",
+        "Fidelización con tarjetas físicas de sellos",
+        "Presencia online básica o inexistente"
+      ],
+      "needs": [
+        "Gestión de inventario multicanal (tienda + online)",
+        "Sistema de e-commerce integrado con stock físico",
+        "CRM para conocer y segmentar clientes",
+        "Análisis de ventas por producto, categoría y temporada",
+        "Automatización de pedidos a proveedores",
+        "Presencia digital profesional (web, Google Business, RRSS)",
+        "Sistema de fidelización digital",
+        "Gestión de devoluciones y postventa eficiente"
+      ],
+      "aiSolutions": [
+        "Predicción de demanda estacional para optimizar stock",
+        "Recomendaciones personalizadas de producto basadas en historial",
+        "Pricing dinámico según demanda, competencia y temporada",
+        "Visión artificial para análisis de tráfico en tienda (heat maps)",
+        "Chatbot de atención al cliente y venta asistida 24/7",
+        "Generación automática de descripciones de producto para e-commerce",
+        "Análisis predictivo de tendencias de moda y consumo",
+        "Detección de fraude en pagos y devoluciones",
+        "Automatización de campañas de email marketing segmentadas"
+      ],
+      "kpis": [
+        "Ventas por m²",
+        "Rotación de inventario",
+        "Tasa de conversión",
+        "Ticket medio",
+        "Ratio de devoluciones"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "SALUD Y BIENESTAR",
+      "color": "#27AE60",
+      "icon": "🏥",
+      "subsectors": [
+        "Clínicas dentales",
+        "Clínicas de fisioterapia",
+        "Centros de estética y belleza",
+        "Peluquerías",
+        "Gimnasios y centros fitness",
+        "Centros de yoga y pilates",
+        "Spas y centros de bienestar",
+        "Clínicas veterinarias",
+        "Ópticas",
+        "Consultas médicas privadas",
+        "Centros de podología",
+        "Centros de nutrición y dietética",
+        "Herbolarios y tiendas naturales"
+      ],
+      "currentProcesses": [
+        "Agendas en papel o software básico",
+        "Historiales clínicos en carpetas físicas",
+        "Cobro manual o con datáfono simple",
+        "Comunicación con pacientes por teléfono",
+        "Marketing por recomendación personal",
+        "Gestión de stock de productos sin sistema",
+        "Facturación manual o con Excel"
+      ],
+      "needs": [
+        "Sistema de citas online con recordatorios automáticos",
+        "Historial digital del paciente/cliente accesible",
+        "Gestión de consentimientos informados digitales",
+        "Pasarela de pago integrada con facturación",
+        "Comunicación automatizada (SMS, email, WhatsApp)",
+        "Gestión de tratamientos y seguimiento de pacientes",
+        "Programa de fidelización y paquetes de servicios",
+        "Cumplimiento RGPD automatizado"
+      ],
+      "aiSolutions": [
+        "Optimización de agenda basada en duración real de tratamientos",
+        "Predicción de cancelaciones y no-shows con overbooking inteligente",
+        "Análisis de imagen para diagnóstico asistido (dental, dermatología)",
+        "Chatbot para triaje inicial y resolución de dudas frecuentes",
+        "Seguimiento personalizado post-tratamiento automatizado",
+        "Recomendación de tratamientos basada en historial del paciente",
+        "Análisis de satisfacción mediante encuestas automatizadas con NLP",
+        "Planificación de entrenamiento personalizado con IA (gimnasios)",
+        "Detección temprana de patrones de abandono de clientes"
+      ],
+      "kpis": [
+        "Tasa de ocupación de agenda",
+        "LTV del paciente",
+        "Tasa de no-show",
+        "Satisfacción NPS",
+        "Retención mensual"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "CONSTRUCCIÓN Y REFORMAS",
+      "color": "#F39C12",
+      "icon": "🏗️",
+      "subsectors": [
+        "Empresas de reformas integrales",
+        "Instaladores (electricidad, fontanería, gas)",
+        "Pintores y decoradores",
+        "Empresas de mudanzas",
+        "Carpinterías y ebanisterías",
+        "Cristaleros y cerrajeros",
+        "Empresas de climatización (HVAC)",
+        "Empresas de impermeabilización",
+        "Arquitectos y aparejadores",
+        "Diseñadores de interiores",
+        "Empresas de domótica",
+        "Empresas de piscinas",
+        "Empresas de jardinería y paisajismo"
+      ],
+      "currentProcesses": [
+        "Presupuestos en Word o Excel sin plantilla estándar",
+        "Comunicación con cliente vía WhatsApp desestructurada",
+        "Gestión de obra con libreta y llamadas telefónicas",
+        "Coordinación de subcontratistas manual",
+        "Fotografía de obra sin sistema de archivo",
+        "Facturación manual con gestoría",
+        "Sin seguimiento formal de postventa",
+        "Búsqueda de clientes por boca a boca"
+      ],
+      "needs": [
+        "Software de presupuestos profesional con plantillas y cálculo automático",
+        "Sistema de gestión de proyectos con timeline y hitos",
+        "Comunicación centralizada con clientes (portal del cliente)",
+        "Gestión documental (planos, permisos, certificados)",
+        "Control de materiales y proveedores",
+        "Fotografía de progreso de obra organizada por fases",
+        "Sistema de facturación por fases/certificaciones",
+        "CRM específico para captación y seguimiento de leads",
+        "Presupuestos comparativos automatizados"
+      ],
+      "aiSolutions": [
+        "Generación automática de presupuestos a partir de planos y mediciones",
+        "Escaneo LiDAR + IA para medición automática de espacios",
+        "Renders 3D automáticos para presentación al cliente",
+        "Predicción de plazos basada en histórico de proyectos similares",
+        "Detección de inconsistencias en presupuestos de competidores",
+        "Asistente IA para normativa técnica (CTE, REBT, RITE)",
+        "Optimización de rutas y planificación de equipos en múltiples obras",
+        "Chatbot de captación y cualificación de leads desde la web",
+        "Análisis de rentabilidad por tipo de obra/cliente"
+      ],
+      "kpis": [
+        "Margen por proyecto",
+        "Plazo medio de ejecución",
+        "Tasa de conversión presupuesto/obra",
+        "Satisfacción postventa",
+        "Ratio de reclamaciones"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "SERVICIOS PROFESIONALES",
+      "color": "#9B59B6",
+      "icon": "💼",
+      "subsectors": [
+        "Asesorías fiscales y contables",
+        "Despachos de abogados",
+        "Agencias inmobiliarias",
+        "Agencias de marketing y publicidad",
+        "Estudios de diseño gráfico",
+        "Consultoras de negocio",
+        "Agencias de seguros",
+        "Academias y centros de formación",
+        "Agencias de viajes",
+        "Gestorías administrativas",
+        "Notarías",
+        "Agencias de empleo y RRHH",
+        "Traductores e intérpretes",
+        "Fotógrafos y videógrafos"
+      ],
+      "currentProcesses": [
+        "Gestión de expedientes en carpetas físicas o local",
+        "Comunicación con clientes por email y teléfono",
+        "Facturación con software genérico",
+        "Marketing limitado a web estática y directorios",
+        "Gestión del tiempo sin herramientas de tracking",
+        "Documentación y contratos en Word sin automatizar",
+        "Sin sistema de captación de leads estructurado"
+      ],
+      "needs": [
+        "Gestión documental digital con búsqueda avanzada",
+        "CRM para gestión del ciclo de vida del cliente",
+        "Automatización de documentos recurrentes (contratos, informes)",
+        "Portal del cliente para seguimiento de expedientes",
+        "Control de tiempo y rentabilidad por proyecto/cliente",
+        "Firma digital integrada",
+        "Automatización de recordatorios y vencimientos",
+        "Marketing digital con captación y nurturing automatizado"
+      ],
+      "aiSolutions": [
+        "Revisión automática de contratos y detección de cláusulas de riesgo",
+        "Generación automática de documentos legales/fiscales a partir de datos",
+        "Chatbot especializado para primera consulta y cualificación",
+        "Análisis predictivo de riesgo fiscal/legal para clientes",
+        "Transcripción y resumen automático de reuniones",
+        "Clasificación automática de documentos entrantes",
+        "Valoración inmobiliaria automatizada con IA (inmobiliarias)",
+        "Personalización de formaciones con IA adaptativa (academias)",
+        "Generación de informes de mercado automáticos"
+      ],
+      "kpis": [
+        "Facturación por profesional",
+        "Horas facturables vs. totales",
+        "LTV del cliente",
+        "Tasa de retención",
+        "Tiempo medio de resolución"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "INDUSTRIA MANUFACTURERA",
+      "color": "#1ABC9C",
+      "icon": "🏭",
+      "subsectors": [
+        "Metalurgia y fabricación metálica",
+        "Industria alimentaria",
+        "Industria textil y confección",
+        "Industria del mueble",
+        "Artes gráficas e impresión",
+        "Industria química y farmacéutica",
+        "Fabricación de maquinaria",
+        "Fabricación de plásticos y caucho",
+        "Industria cerámica y del vidrio",
+        "Industria del papel y cartón",
+        "Fabricación de materiales de construcción",
+        "Industria cosmética"
+      ],
+      "currentProcesses": [
+        "Planificación de producción en Excel",
+        "Control de calidad manual con muestreo físico",
+        "Mantenimiento correctivo (se repara cuando se rompe)",
+        "Gestión de almacén con hojas de cálculo",
+        "Trazabilidad parcial o manual",
+        "Pedidos de materia prima por experiencia",
+        "Documentación de normativas en papel"
+      ],
+      "needs": [
+        "Sistema MES (Manufacturing Execution System)",
+        "Planificación de producción automatizada (MRP/ERP)",
+        "Control de calidad digitalizado con trazabilidad completa",
+        "Mantenimiento preventivo y predictivo",
+        "Gestión de almacén con código de barras/RFID",
+        "Monitorización de máquinas en tiempo real (IoT)",
+        "Cumplimiento normativo automatizado (ISO, CE, HACCP)",
+        "Gestión energética y sostenibilidad"
+      ],
+      "aiSolutions": [
+        "Mantenimiento predictivo con sensores IoT y machine learning",
+        "Visión artificial para control de calidad en línea de producción",
+        "Optimización de la planificación de producción con IA",
+        "Predicción de demanda para ajuste de producción",
+        "Detección de anomalías en procesos productivos en tiempo real",
+        "Optimización energética con IA (consumo de máquinas)",
+        "Gemelo digital de la planta para simulación de escenarios",
+        "Robótica colaborativa (cobots) con IA adaptativa",
+        "Optimización de la cadena de suministro con análisis predictivo"
+      ],
+      "kpis": [
+        "OEE (Eficiencia Global)",
+        "Tasa de defectos",
+        "Tiempo de inactividad",
+        "Coste unitario",
+        "Lead time"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "TRANSPORTE Y LOGÍSTICA",
+      "color": "#E67E22",
+      "icon": "🚛",
+      "subsectors": [
+        "Empresas de mensajería y paquetería",
+        "Transporte de mercancías por carretera",
+        "Empresas de mudanzas",
+        "Flotas de taxi y VTC",
+        "Empresas de alquiler de vehículos",
+        "Operadores logísticos y almacenes",
+        "Empresas de transporte frigorífico",
+        "Autoescuelas",
+        "Talleres mecánicos",
+        "Estaciones de servicio",
+        "Aparcamientos"
+      ],
+      "currentProcesses": [
+        "Planificación de rutas manual o con GPS básico",
+        "Gestión de flotas con Excel",
+        "Documentación de transporte en papel (CMR, albaranes)",
+        "Comunicación con conductores por teléfono",
+        "Facturación manual por servicio",
+        "Control de combustible sin telemática",
+        "Mantenimiento de vehículos por kilómetros aproximados"
+      ],
+      "needs": [
+        "Software de gestión de flotas con geolocalización",
+        "Optimización de rutas en tiempo real",
+        "Documentación digital (e-CMR, albaranes electrónicos)",
+        "Control telemático de vehículos (consumo, conducción)",
+        "Gestión de mantenimiento preventivo de flota",
+        "Portal de cliente para seguimiento de envíos",
+        "Gestión de conductores y cumplimiento de normativa (tacógrafo)",
+        "Automatización de facturación y cobros"
+      ],
+      "aiSolutions": [
+        "Optimización dinámica de rutas con IA (tráfico, clima, restricciones)",
+        "Predicción de demanda de transporte por zona y periodo",
+        "Mantenimiento predictivo de vehículos basado en telemetría",
+        "Conducción eficiente con scoring de conductores",
+        "Automatización de la asignación de pedidos a vehículos",
+        "Visión artificial para verificación de cargas y embalajes",
+        "Predicción de tiempos de entrega con machine learning",
+        "Chatbot para gestión de incidencias y tracking de envíos",
+        "Análisis de rentabilidad por ruta/cliente/vehículo"
+      ],
+      "kpis": [
+        "Coste por km",
+        "Tasa de entrega a tiempo",
+        "Utilización de flota",
+        "Consumo medio",
+        "Satisfacción del cliente"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "AGRICULTURA Y GANADERÍA",
+      "color": "#2ECC71",
+      "icon": "🌾",
+      "subsectors": [
+        "Explotaciones agrícolas extensivas",
+        "Horticultura y cultivos intensivos",
+        "Viticultura y bodegas",
+        "Olivar y producción de aceite",
+        "Ganadería vacuna, ovina y porcina",
+        "Avicultura",
+        "Acuicultura y pesca",
+        "Cooperativas agrarias",
+        "Viveros y centros de jardinería",
+        "Empresas de servicios agrícolas"
+      ],
+      "currentProcesses": [
+        "Planificación de cultivos por experiencia/tradición",
+        "Riego manual o con programadores básicos",
+        "Control de plagas reactivo",
+        "Gestión ganadera con libretas de campo",
+        "Comercialización a través de intermediarios",
+        "Trazabilidad parcial y en papel",
+        "Contabilidad delegada en cooperativa o gestoría"
+      ],
+      "needs": [
+        "Monitorización de cultivos con sensores (humedad, temperatura)",
+        "Riego inteligente basado en datos de suelo y clima",
+        "Trazabilidad completa de la producción",
+        "Gestión de cuaderno de campo digital (obligatorio UE)",
+        "Optimización de fertilización y tratamientos",
+        "Comercialización directa (venta online, B2B)",
+        "Cumplimiento de PAC y normativa medioambiental",
+        "Gestión de maquinaria y mantenimiento"
+      ],
+      "aiSolutions": [
+        "Agricultura de precisión: drones + IA para análisis de cultivos",
+        "Predicción de cosechas basada en datos históricos y clima",
+        "Detección temprana de plagas y enfermedades con visión artificial",
+        "Optimización de riego con IA (ahorro hídrico hasta 30%)",
+        "Predicción de precios de mercado para optimizar momento de venta",
+        "Monitorización de bienestar animal con sensores y ML",
+        "Automatización de alimentación animal con IA adaptativa",
+        "Predicción de fertilidad y ciclos reproductivos del ganado",
+        "Trazabilidad blockchain de la cadena alimentaria"
+      ],
+      "kpis": [
+        "Rendimiento por hectárea",
+        "Coste de producción",
+        "Eficiencia hídrica",
+        "Tasa de mortalidad (ganadería)",
+        "Precio medio de venta"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "EDUCACIÓN Y FORMACIÓN",
+      "color": "#8E44AD",
+      "icon": "🎓",
+      "subsectors": [
+        "Academias de idiomas",
+        "Centros de formación profesional",
+        "Autoescuelas",
+        "Academias de refuerzo escolar",
+        "Centros de oposiciones",
+        "Escuelas de música y arte",
+        "Centros de formación online",
+        "Guarderías y escuelas infantiles",
+        "Centros de educación especial",
+        "Academias de baile",
+        "Escuelas de cocina"
+      ],
+      "currentProcesses": [
+        "Matriculación en papel o formularios web básicos",
+        "Gestión de aulas y horarios manual",
+        "Comunicación con alumnos por email masivo",
+        "Evaluación y calificaciones en Excel",
+        "Material didáctico estático (fotocopias, PDF)",
+        "Cobro de mensualidades con recibos manuales",
+        "Marketing limitado a carteles y redes sociales básicas"
+      ],
+      "needs": [
+        "Plataforma de gestión académica integral (LMS)",
+        "Matriculación y cobros online automatizados",
+        "Portal del alumno con progreso y calificaciones",
+        "Comunicación multicanal automatizada con familias",
+        "Gestión de aulas, recursos y profesorado",
+        "Contenido digital interactivo",
+        "Análisis de rendimiento académico",
+        "Control de asistencia digitalizado"
+      ],
+      "aiSolutions": [
+        "Aprendizaje adaptativo: itinerarios personalizados según nivel del alumno",
+        "Corrección automática de ejercicios con feedback detallado",
+        "Tutoría virtual con IA para resolución de dudas 24/7",
+        "Predicción de abandono escolar para intervención temprana",
+        "Generación automática de ejercicios y exámenes personalizados",
+        "Análisis de sentimiento en feedback de alumnos",
+        "Reconocimiento de voz para práctica de idiomas",
+        "Detección de plagio con IA avanzada",
+        "Chatbot de admisiones y consultas para nuevos alumnos"
+      ],
+      "kpis": [
+        "Tasa de retención de alumnos",
+        "NPS de satisfacción",
+        "Tasa de aprobados",
+        "Coste de adquisición por alumno",
+        "Ratio alumno/profesor"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "SERVICIOS DE MANTENIMIENTO Y LIMPIEZA",
+      "color": "#16A085",
+      "icon": "🧹",
+      "subsectors": [
+        "Empresas de limpieza",
+        "Servicios de control de plagas",
+        "Empresas de mantenimiento de edificios",
+        "Servicios de jardinería",
+        "Lavanderías y tintorerías",
+        "Empresas de gestión de residuos",
+        "Servicios de desinfección",
+        "Mantenimiento de instalaciones deportivas",
+        "Limpieza industrial"
+      ],
+      "currentProcesses": [
+        "Planificación de servicios con cuadrantes manuales",
+        "Partes de trabajo en papel",
+        "Comunicación con personal de campo por teléfono",
+        "Control de productos y materiales sin sistema",
+        "Presupuestos manuales",
+        "Facturación por servicio en Excel",
+        "Sin medición de calidad del servicio"
+      ],
+      "needs": [
+        "Software de gestión de servicios de campo (FSM)",
+        "Partes de trabajo digitales con firma del cliente",
+        "Geolocalización de equipos y optimización de rutas",
+        "Control de stock de productos y materiales",
+        "Planificación automática de servicios recurrentes",
+        "Portal del cliente para solicitudes y seguimiento",
+        "Control de calidad con checklists digitales",
+        "Facturación automática basada en partes de trabajo"
+      ],
+      "aiSolutions": [
+        "Optimización de rutas y asignación de equipos con IA",
+        "Predicción de necesidades de servicio (control de plagas estacional)",
+        "Visión artificial para verificación de calidad de limpieza",
+        "Chatbot de atención para solicitudes urgentes 24/7",
+        "Análisis predictivo de consumo de productos para optimizar compras",
+        "IoT para monitorización de niveles de limpieza en edificios",
+        "Automatización de presupuestos basada en m² y tipo de servicio",
+        "Scoring de clientes para priorización de servicios"
+      ],
+      "kpis": [
+        "Servicios completados/día",
+        "Satisfacción del cliente",
+        "Coste por servicio",
+        "Tasa de reclamación",
+        "Ratio de renovación de contrato"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "TECNOLOGÍA Y COMUNICACIONES",
+      "color": "#2C3E50",
+      "icon": "💻",
+      "subsectors": [
+        "Tiendas de reparación de móviles/portátiles",
+        "Servicios de reparación de electrodomésticos",
+        "Empresas de telecomunicaciones locales",
+        "Empresas de instalación de redes",
+        "Servicios informáticos y soporte IT",
+        "Empresas de domótica e IoT",
+        "Empresas de ciberseguridad",
+        "Empresas de desarrollo de software",
+        "Tiendas de componentes electrónicos"
+      ],
+      "currentProcesses": [
+        "Recepción de equipos con fichas en papel",
+        "Diagnóstico manual sin base de conocimiento",
+        "Comunicación de estado de reparación por teléfono",
+        "Presupuestos manuales por correo o WhatsApp",
+        "Sin sistema de seguimiento de garantías",
+        "Stock de repuestos sin control sistematizado",
+        "Marketing básico con web estática"
+      ],
+      "needs": [
+        "Sistema de tickets para gestión de reparaciones/soporte",
+        "Base de conocimiento para diagnósticos rápidos",
+        "Portal de cliente para seguimiento de reparaciones",
+        "Gestión de garantías y contratos de mantenimiento",
+        "Inventario de repuestos con compatibilidades",
+        "Automatización de comunicaciones de estado",
+        "CRM con historial técnico del cliente",
+        "Marketing digital y posicionamiento SEO local"
+      ],
+      "aiSolutions": [
+        "Diagnóstico asistido por IA basado en síntomas reportados",
+        "Chatbot técnico para resolución de incidencias de nivel 1",
+        "Predicción de fallos basada en histórico de reparaciones",
+        "Clasificación automática de tickets por urgencia y tipo",
+        "Análisis de imágenes para diagnóstico visual de averías",
+        "Recomendación automática de repuestos compatibles",
+        "Generación automática de informes técnicos",
+        "SEO automatizado con IA para posicionamiento local",
+        "Monitorización proactiva de equipos con IoT + IA"
+      ],
+      "kpis": [
+        "Tiempo medio de reparación",
+        "Tasa de resolución en primera visita",
+        "Satisfacción del cliente",
+        "Facturación por técnico",
+        "Ratio de garantías"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "SECTOR INMOBILIARIO",
+      "color": "#D35400",
+      "icon": "🏠",
+      "subsectors": [
+        "Agencias inmobiliarias",
+        "Administradores de fincas",
+        "Promotoras inmobiliarias",
+        "Empresas de tasación",
+        "Portales inmobiliarios locales",
+        "Gestión de alquiler vacacional",
+        "Coworkings y espacios compartidos"
+      ],
+      "currentProcesses": [
+        "Publicación manual en múltiples portales",
+        "Gestión de visitas por teléfono y agenda",
+        "Documentación de inmuebles con fotos de móvil",
+        "Contratos en Word sin automatizar",
+        "Seguimiento de leads en Excel o libreta",
+        "Valoración de inmuebles por experiencia del agente",
+        "Cobro de alquileres manual"
+      ],
+      "needs": [
+        "CRM inmobiliario con publicación multiportal",
+        "Tour virtual y fotografía profesional",
+        "Automatización de documentos (contratos, mandatos)",
+        "Gestión de leads con seguimiento automatizado",
+        "Valoración digital de inmuebles",
+        "Portal de propietarios para seguimiento",
+        "Gestión de cobros y morosidad automatizada",
+        "Firma digital de contratos"
+      ],
+      "aiSolutions": [
+        "Valoración automática de inmuebles con IA (AVM)",
+        "Matching inteligente entre demanda y oferta de inmuebles",
+        "Generación automática de descripciones y anuncios optimizados",
+        "Home staging virtual con IA generativa",
+        "Predicción de tendencias de mercado por zona",
+        "Chatbot inmobiliario para captación y cualificación de leads 24/7",
+        "Análisis de documentación legal automático (cargas, servidumbres)",
+        "Predicción de morosidad en alquileres",
+        "Fotografía mejorada con IA (retoque, virtual staging)"
+      ],
+      "kpis": [
+        "Tiempo medio de venta/alquiler",
+        "Tasa de conversión lead/cierre",
+        "Comisión media",
+        "Cartera activa",
+        "Morosidad en alquileres"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "ENERGÍA Y SOSTENIBILIDAD",
+      "color": "#F1C40F",
+      "icon": "☀️",
+      "subsectors": [
+        "Instaladores de placas solares",
+        "Empresas de eficiencia energética",
+        "Instaladores de puntos de carga EV",
+        "Empresas de certificación energética",
+        "Comercializadoras de energía",
+        "Empresas de biomasa y pellets",
+        "Reciclaje y gestión de residuos",
+        "Consultoría medioambiental"
+      ],
+      "currentProcesses": [
+        "Estudios de viabilidad manuales en Excel",
+        "Presupuestos sin herramientas de cálculo específicas",
+        "Documentación de subvenciones manual",
+        "Gestión de proyectos sin software",
+        "Seguimiento de instalaciones sin monitorización",
+        "Mantenimiento reactivo de instalaciones"
+      ],
+      "needs": [
+        "Software de diseño de instalaciones fotovoltaicas",
+        "Gestión automatizada de trámites y subvenciones",
+        "Monitorización remota de instalaciones",
+        "CRM para seguimiento de oportunidades comerciales",
+        "Gestión de proyectos con control de materiales",
+        "Calculadoras de ahorro energético para cliente final",
+        "Cumplimiento normativo automatizado"
+      ],
+      "aiSolutions": [
+        "Diseño automático de instalaciones solares con IA (orientación, sombras)",
+        "Predicción de producción energética basada en datos meteorológicos",
+        "Optimización del autoconsumo con IA (patrones de consumo)",
+        "Chatbot para cualificación de leads interesados en renovables",
+        "Detección de anomalías en rendimiento de instalaciones",
+        "Predicción de necesidades de mantenimiento",
+        "Automatización de informes de certificación energética",
+        "Análisis de retorno de inversión personalizado con IA"
+      ],
+      "kpis": [
+        "kWh producidos/instalados",
+        "Tiempo medio de instalación",
+        "ROI del cliente",
+        "Tasa de conversión",
+        "Satisfacción postventa"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "AUTOMOCIÓN",
+      "color": "#95A5A6",
+      "icon": "🚗",
+      "subsectors": [
+        "Talleres mecánicos",
+        "Talleres de chapa y pintura",
+        "ITV privadas",
+        "Concesionarios de coches",
+        "Tiendas de repuestos",
+        "Centros de lavado de coches",
+        "Empresas de alquiler de vehículos",
+        "Desguaces y centros de reciclaje",
+        "Talleres de motos y bicicletas",
+        "Empresas de grúas y asistencia en carretera"
+      ],
+      "currentProcesses": [
+        "Recepción de vehículos en papel",
+        "Diagnóstico manual o con máquinas básicas",
+        "Presupuestos verbales o en papel",
+        "Búsqueda de repuestos por teléfono a proveedores",
+        "Comunicación de estado por llamada al cliente",
+        "Facturación manual",
+        "Sin historial digitalizado del vehículo",
+        "Marketing nulo o básico"
+      ],
+      "needs": [
+        "Software de gestión de taller (DMS)",
+        "Historial digital de cada vehículo",
+        "Presupuestos digitales con aprobación del cliente",
+        "Catálogo de repuestos con precios actualizados",
+        "Comunicación automática del estado de reparación",
+        "Gestión de citas online",
+        "Control de tiempos de trabajo por operario",
+        "Facturación integrada con gestión de cobros"
+      ],
+      "aiSolutions": [
+        "Diagnóstico asistido por IA basado en códigos OBD y síntomas",
+        "Presupuestos automáticos basados en diagnóstico + precios de repuestos",
+        "Predicción de mantenimientos futuros por vehículo",
+        "Reconocimiento de matrículas para check-in automático",
+        "Chatbot de citas y consultas para clientes",
+        "Análisis de imágenes para evaluación de daños (chapa/pintura)",
+        "Optimización de la planificación de taller",
+        "Recomendaciones proactivas de mantenimiento al cliente",
+        "Marketing personalizado basado en antigüedad y km del vehículo"
+      ],
+      "kpis": [
+        "Facturación por elevador",
+        "Tiempo medio de reparación",
+        "Ticket medio",
+        "Tasa de retorno del cliente",
+        "Ratio de aceptación de presupuesto"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "OCIO, CULTURA Y EVENTOS",
+      "color": "#C0392B",
+      "icon": "🎭",
+      "subsectors": [
+        "Salas de escape room",
+        "Parques de aventura y ocio",
+        "Cines y teatros",
+        "Salas de conciertos",
+        "Organizadores de eventos y bodas",
+        "Empresas de catering para eventos",
+        "Alquiler de equipamiento (sonido, iluminación)",
+        "Ludotecas y parques infantiles",
+        "Empresas de turismo activo",
+        "Guías turísticos"
+      ],
+      "currentProcesses": [
+        "Reservas por teléfono o email",
+        "Gestión de eventos en hojas de cálculo",
+        "Coordinación de proveedores por WhatsApp",
+        "Venta de entradas manual o con plataformas genéricas",
+        "Marketing en redes sociales sin estrategia",
+        "Presupuestos de eventos manuales",
+        "Sin análisis de satisfacción post-evento"
+      ],
+      "needs": [
+        "Sistema de reservas y ticketing online",
+        "CRM para gestión de clientes y eventos",
+        "Gestión de proveedores y logística de eventos",
+        "Marketing digital con segmentación",
+        "Portal del cliente con planificación en tiempo real",
+        "Gestión de contratos y pagos por fases",
+        "Análisis de satisfacción post-evento",
+        "Presencia en plataformas de eventos y bodas"
+      ],
+      "aiSolutions": [
+        "Pricing dinámico de entradas basado en demanda y anticipación",
+        "Recomendación personalizada de eventos al usuario",
+        "Chatbot de reservas y planificación de eventos",
+        "Generación automática de propuestas de evento personalizadas",
+        "Análisis de sentimiento post-evento en redes sociales",
+        "Predicción de asistencia para optimizar logística",
+        "Generación de contenido visual y promocional con IA generativa",
+        "Matching IA entre cliente y proveedor ideal para cada evento"
+      ],
+      "kpis": [
+        "Tasa de ocupación",
+        "Ticket medio por asistente",
+        "NPS post-evento",
+        "Tasa de conversión de presupuestos",
+        "Ratio de repetición"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "SERVICIOS FINANCIEROS Y SEGUROS",
+      "color": "#34495E",
+      "icon": "🏦",
+      "subsectors": [
+        "Corredurías de seguros",
+        "Asesores financieros independientes",
+        "Gestoras de cobros",
+        "Servicios de factoring",
+        "Casas de cambio",
+        "Empresas de recobro de deudas",
+        "Mediadores de crédito"
+      ],
+      "currentProcesses": [
+        "Comparación de pólizas manual",
+        "Gestión de clientes en Excel",
+        "Documentación en papel y PDF",
+        "Comunicación de vencimientos por carta",
+        "Renovaciones manuales con llamada telefónica",
+        "Sin análisis de cartera de clientes"
+      ],
+      "needs": [
+        "CRM especializado en seguros/finanzas",
+        "Comparador multicompañía integrado",
+        "Gestión automática de renovaciones y vencimientos",
+        "Portal del cliente para gestión de pólizas",
+        "Firma digital de documentos",
+        "Análisis de cartera y cross-selling",
+        "Cumplimiento normativo automatizado (LPDP, MiFID, IDD)"
+      ],
+      "aiSolutions": [
+        "Recomendación personalizada de productos según perfil del cliente",
+        "Detección de infraseguro y oportunidades de cross-selling",
+        "Chatbot de atención y primer aviso de siniestro",
+        "Análisis predictivo de riesgo de cancelación de clientes",
+        "Valoración automática de siniestros con IA",
+        "Generación automática de informes regulatorios",
+        "Análisis de fraude en reclamaciones",
+        "Automatización de procesos de recobro con scoring de deudores"
+      ],
+      "kpis": [
+        "Prima media por cliente",
+        "Tasa de retención",
+        "Ratio de siniestralidad",
+        "Cross-selling ratio",
+        "Tiempo de resolución de siniestro"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "COMERCIO MAYORISTA DE ALIMENTACIÓN",
+      "color": "#D4AC0D",
+      "icon": "📦",
+      "subsectors": [
+        "Mayoristas de frutas y hortalizas (Mercabarna, Mercamadrid)",
+        "Mayoristas de pescado y marisco",
+        "Mayoristas de carne y embutidos",
+        "Distribuidores de legumbres, arroz y pasta seca",
+        "Distribuidores de conservas y productos envasados",
+        "Mayoristas de congelados",
+        "Distribuidores de lácteos y huevos",
+        "Distribuidores de panadería y bollería industrial",
+        "Mayoristas de frutos secos y especias",
+        "Distribuidores de bebidas (agua, refrescos, cerveza, vino)",
+        "Mayoristas de productos ecológicos/bio (Biomarket)",
+        "Cash & Carry (Makro, GM Cash, Gros Mercat)",
+        "Distribuidores de alimentación para hostelería (foodservice)",
+        "Cooperativas agrarias de comercialización",
+        "Mayoristas de flores y plantas (Mercabarna-flor)",
+        "Intermediarios y comisionistas agroalimentarios",
+        "Centrales de compra de alimentación",
+        "Plataformas de distribución de última milla alimentaria"
+      ],
+      "currentProcesses": [
+        "Pedidos recibidos por teléfono, WhatsApp o fax a horas de madrugada",
+        "Facturación manual con albaranes en papel y triple copia",
+        "Control de stock por conteo visual o estimación en cámara",
+        "Trazabilidad en cuadernos o fichas de papel (lote, origen, fecha)",
+        "Fijación de precios diaria por intuición del mayorista según mercado",
+        "Gestión de cobros a clientes con libretas de fiados y recibos manuales",
+        "Comunicación con proveedores/origen por teléfono a horas intempestivas",
+        "Control de calidad visual y manual sin registros fotográficos",
+        "Gestión de merma sin medición real (se asume como pérdida aceptable)",
+        "Logística de reparto con rutas fijas sin optimización",
+        "Pesaje manual con báscula y anotación en papel",
+        "Sin presencia digital: ni web, ni e-commerce, ni Google Business",
+        "Gestión del personal de carga/descarga sin registro de horas"
+      ],
+      "needs": [
+        "Sistema de pedidos digital accesible desde móvil (para clientes que piden de madrugada)",
+        "TPV/ERP específico para mayorista alimentario con gestión de lotes y caducidades",
+        "Trazabilidad completa automatizada: del campo al cliente final (exigencia UE)",
+        "Gestión de stock en tiempo real con lectores de código de barras/QR",
+        "Sistema de pesaje integrado con facturación automática",
+        "Plataforma de pricing dinámico basada en oferta/demanda del día",
+        "Gestión de cobros y morosidad con alertas y límites de crédito",
+        "Control de merma digitalizado: registro por producto, causa y coste",
+        "Catálogo digital de productos con precios actualizados para clientes",
+        "E-commerce B2B para pedidos de restaurantes, tiendas y comercio minorista",
+        "Gestión de transporte y reparto con rutas y horarios",
+        "Cumplimiento normativo automatizado (APPCC, alérgenos, etiquetado, cuaderno digital)",
+        "Control de temperatura en cámaras frigoríficas con alertas",
+        "Sistema de devoluciones y reclamaciones de calidad trazable"
+      ],
+      "aiSolutions": [
+        "Predicción de demanda diaria por producto basada en histórico, clima, festivos y tendencias",
+        "Optimización automática de precios según oferta del día, stock y perecibilidad",
+        "Visión artificial para clasificación automática de calidad (calibre, color, madurez de fruta)",
+        "Predicción de merma por producto para ajustar compras y minimizar desperdicio",
+        "Chatbot/app de pedidos con IA para clientes habituales (sugiere pedido basado en historial)",
+        "Optimización de rutas de reparto con IA (tráfico, ventanas de entrega, carga del camión)",
+        "Detección automática de anomalías de temperatura en cámaras con IoT + ML",
+        "Scoring de clientes para gestión de crédito y predicción de morosidad",
+        "Análisis predictivo de tendencias de consumo para anticipar qué productos comprar",
+        "OCR + IA para digitalización automática de albaranes y documentos de origen",
+        "Trazabilidad inteligente con blockchain para certificar origen y cadena de frío",
+        "Automatización de informes APPCC y registros sanitarios",
+        "Reconocimiento de imágenes para control de calidad en recepción de mercancía",
+        "Asistente IA para negociación con proveedores basado en precios históricos de mercado"
+      ],
+      "kpis": [
+        "Merma por categoría (%)",
+        "Rotación de stock (días)",
+        "Margen por kg/unidad",
+        "Tasa de morosidad",
+        "Pedidos/día por cliente",
+        "Coste logístico por entrega"
+      ]
+    }
+  ]
+}
